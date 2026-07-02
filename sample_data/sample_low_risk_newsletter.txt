@@ -1,0 +1,21 @@
+Quarterly Team Newsletter - Q2 2026
+
+Welcome to this quarter's team update!
+
+Highlights:
+- The engineering team shipped three new features this quarter, improving
+  page load times by 22% and reducing customer-reported bugs by 15%.
+- Our design team ran a workshop on accessible color palettes, which the
+  whole company found useful for upcoming product redesigns.
+- We welcomed two new interns to the data team, who are working on
+  open-source visualization tooling.
+
+Upcoming Events:
+- Monthly town hall: first Friday of next month
+- Hackathon: planning is underway, more details soon
+- Team offsite: location still being decided among a shortlist of options
+
+Feedback and suggestions for future newsletters are always welcome. Reach
+out to the newsletter team through the usual internal channels.
+
+Thanks for reading, and see you all next quarter!

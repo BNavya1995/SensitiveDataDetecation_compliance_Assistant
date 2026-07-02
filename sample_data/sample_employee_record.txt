@@ -1,0 +1,19 @@
+CONFIDENTIAL - INTERNAL USE ONLY
+
+Employee Record - HR Department
+Employee ID: EMP-10234
+Name: Ravi Kumar
+Email: ravi.kumar@examplecorp.com
+Phone: 9876543210
+Aadhaar Number: 0000 0000 0000
+PAN Number: ABCDE1234F
+
+Payroll Details:
+Bank Account IFSC: HDFC0001234
+Credit Card on file for reimbursement: 0000 0000 0000 0000
+
+System Access:
+api_key: demo-api-key-000000
+password: ExamplePass123!
+
+Note: This document is proprietary and must not be distributed outside the organization.

@@ -1,0 +1,18 @@
+Customer Support Ticket Log - Internal Use Only
+
+Ticket #4521
+Customer: Priya Menon
+Email: priya.menon@customermail.com
+Phone: 9845123456
+Issue: Unable to reset password on mobile app, requested callback.
+Status: Resolved
+
+Ticket #4522
+Customer: Arjun Nair
+Email: arjun.nair@customermail.com
+Phone: 9812345670
+Issue: Billing question about last invoice, referred to accounts team.
+Status: Open
+
+Notes for internal use only: please do not forward this log outside the
+support team distribution list without redacting customer contact details.
